@@ -1,0 +1,209 @@
+/* ==========================================
+   PALETA PLAZA DEL SABOR - FONDO CLARO + TARJETAS CAFÉ
+   ========================================== */
+:root {
+  --primary-red: #EF2917;       
+  --vibrant-orange: #F9A620;    /* Nuestro color de impacto principal */
+  --light-bg: #FAF5EE;          /* Fondo general claro y cálido tipo crema */
+  --card-brown: #2d1108;        /* Color café elegante para las tarjetas y contenedores */
+  --deep-green: #104911;        /* Verde oscuro para Navbar y Footer */
+  --text-on-light: #2b1711;     /* Texto oscuro nítido para fondos claros */
+  --text-on-dark: #f3e9e2;      /* Texto claro nítido para las tarjetas café */
+  --white: #FFFFFF;
+}
+
+/* Cuerpo con fondo claro y acogedor */
+body {
+  background-color: var(--light-bg);
+  color: var(--text-on-light);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Títulos principales fuera de tarjetas */
+h1, h2, h3, h4, h5, .display-5 {
+  color: var(--text-on-light);
+  font-weight: 800;
+}
+
+/* ------------------------------------------
+   NAVBAR (Verde Oscuro con acentos naranjas)
+   ------------------------------------------ */
+.navbar {
+  background-color: var(--deep-green) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  border-bottom: 4px solid var(--vibrant-orange);
+}
+
+.navbar-brand {
+  color: var(--vibrant-orange) !important;
+  font-weight: 900;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--vibrant-orange) !important;
+  background-color: rgba(249, 166, 32, 0.15);
+  border-radius: 6px;
+}
+
+/* ------------------------------------------
+   BANNER / HERO
+   ------------------------------------------ */
+.bg-light {
+  background: linear-gradient(135deg, #ffffff 0%, #f7ebe1) !important;
+  border: 2px solid var(--vibrant-orange);
+  border-left: 12px solid var(--vibrant-orange) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.bg-light h1, 
+.bg-light .display-5 {
+  color: var(--text-on-light) !important;
+}
+
+.bg-light p {
+  color: #5c453c !important;
+  font-weight: 500;
+}
+
+/* ------------------------------------------
+   TARJETAS Y CONTENEDORES (¡Color Café Solicitado!)
+   ------------------------------------------ */
+.card, .bg-white {
+  background-color: var(--card-brown) !important;
+  border-radius: 16px !important;
+  border: 2px solid rgba(249, 166, 32, 0.3) !important;
+  box-shadow: 0 8px 25px rgba(43, 23, 17, 0.15);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--vibrant-orange) !important;
+  box-shadow: 0 12px 30px rgba(249, 166, 32, 0.25) !important;
+}
+
+/* Textos dentro de las tarjetas café (Corregidos a claros para perfecta lectura) */
+.card h1, .card h2, .card h3, .card h4, .card h5,
+.bg-white h1, .bg-white h2, .bg-white h3, .bg-white h4, .bg-white h5 {
+  color: var(--vibrant-orange) !important;
+}
+
+.card p, .card-text, .bg-white p {
+  color: var(--text-on-dark) !important;
+}
+
+/* ------------------------------------------
+   BOTONES (Naranja Vibrante de alto impacto)
+   ------------------------------------------ */
+.btn-primary {
+  background: linear-gradient(135deg, #ffb333 0%, var(--vibrant-orange) 100%) !important;
+  border: none !important;
+  color: #1a0702 !important; 
+  font-weight: 800;
+  padding: 0.7rem 1.6rem;
+  border-radius: 50rem;
+  box-shadow: 0 4px 15px rgba(249, 166, 32, 0.4);
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover, 
+.btn-primary:focus {
+  transform: scale(1.03);
+  box-shadow: 0 6px 25px rgba(249, 166, 32, 0.7);
+  background: linear-gradient(135deg, #ffc259 0%, #ff9e00) !important;
+  color: #1a0702 !important;
+}
+
+/* ------------------------------------------
+   ACORDEÓN (FAQ y PQRS con estilo café)
+   ------------------------------------------ */
+.accordion-item {
+  border: 2px solid rgba(249, 166, 32, 0.3) !important;
+  margin-bottom: 0.8rem;
+  border-radius: 12px !important;
+  overflow: hidden;
+  background-color: var(--card-brown);
+}
+
+.accordion-button {
+  background-color: var(--card-brown) !important;
+  color: var(--text-on-dark) !important;
+  font-weight: 700;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #3b180a !important;
+  color: var(--vibrant-orange) !important;
+}
+
+.accordion-button::after {
+  filter: invert(1); /* Hace que la flecha del acordeón se vea blanca y clara sobre el fondo café */
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(249, 166, 32, 0.3) !important;
+  border-color: var(--vibrant-orange) !important;
+}
+
+/* Textos dentro del cuerpo del acordeón desplegado */
+.accordion-body {
+  color: var(--text-on-dark) !important;
+}
+
+/* ------------------------------------------
+   CARRUSEL Y SIDEBAR DE CATEGORÍAS
+   ------------------------------------------ */
+.carousel-item {
+  background-color: var(--card-brown);
+  color: var(--white);
+  border-radius: 12px;
+}
+
+a.text-primary, .list-group-item.active {
+  color: var(--primary-red) !important;
+  font-weight: bold;
+}
+
+/* ==========================================
+   FOOTER (Forzado a Verde Profundo)
+   ========================================== */
+footer, 
+footer.bg-dark {
+  background-color: var(--deep-green) !important;
+  color: var(--white) !important;
+  border-top: 6px solid var(--vibrant-orange) !important;
+}
+
+footer h5, footer .text-warning {
+  color: var(--vibrant-orange) !important;
+  font-weight: 800;
+}
+
+footer a {
+  color: #e2dcd6 !important;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: var(--vibrant-orange) !important;
+  text-decoration: underline !important;
+}
+
+.card img.card-img-top {
+    height: 180px !important;
+    object-fit: cover !important;
+    width: 100% !important;
+}

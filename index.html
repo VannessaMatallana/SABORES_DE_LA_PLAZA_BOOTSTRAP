@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SABORES DE LA PLAZA</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Sabores de la Plaza</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="puestos.html">Nuestros puestos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contactanos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <div class="p-5 rounded-4 text-center text-dark shadow-lg"
+      style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('imagenes/plaza-principal.png') no-repeat center center; background-size: cover; min-height: 450px; display: flex; align-items: center; justify-content: center;">
+
+      <div class="p-5 bg-white bg-opacity-90 rounded-3 shadow border border-warning border-3 w-75">
+        <h1 class="fw-bold mb-3">Sabores de la Plaza</h1>
+        <p class="fs-5 text-secondary mb-4">Lo mejor de nuestra plaza de mercado directo a tu mesa, fresco y hecho con
+          amor.</p>
+        <a href="puestos.html" class="btn btn-warning btn-lg text-dark fw-bold px-4 shadow-sm">VER NUESTROS PUESTOS</a>
+      </div>
+
+    </div>
+  </main>
+
+  <section class="container my-5">
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="p-3 border bg-white rounded shadow-sm h-100">
+          <h3>100% Fresco</h3>
+          <p>Frutas, verduras y alimentos traídos directamente del campo colombiano cada mañana.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="p-3 border bg-white rounded shadow-sm h-100">
+          <h3>Sabor Local</h3>
+          <p>Apoyamos a los emprendedores y puestos tradicionales de nuestra plaza.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="p-3 border bg-white rounded shadow-sm h-100">
+          <h3>Hecho a Mano</h3>
+          <p>Panadería artesanal, amasijos y preparaciones tradicionales con sazón única.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8">
+        <h2 class="text-center fw-bold mb-4">Preguntas Frecuentes</h2>
+        <div class="accordion shadow-sm" id="accordionFAQ">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                ¿Cómo puedo realizar un pedido en los puestos de la plaza?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-item collapse show" aria-labelledby="headingOne"
+              data-bs-parent="#accordionFAQ">
+              <div class="accordion-body text-muted">
+                Puedes ingresar a nuestra sección de <strong>Contáctanos</strong>, elegir el puesto de tu preferencia en
+                el formulario y dejarnos detallados los productos que deseas pedir. Nos pondremos en contacto contigo de
+                inmediato.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                ¿Los productos son frescos y de producción local?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-item collapse" aria-labelledby="headingTwo"
+              data-bs-parent="#accordionFAQ">
+              <div class="accordion-body text-muted">
+                ¡Sí, totalmente! Todos nuestros emprendimientos trabajan con cosechas y productos traídos directamente
+                del campo colombiano cada madrugada, garantizando la mejor calidad y apoyo al mercado local.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                ¿Tienen opciones para personas vegetarianas o veganas?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-item collapse" aria-labelledby="headingThree"
+              data-bs-parent="#accordionFAQ">
+              <div class="accordion-body text-muted">
+                ¡Claro que sí! Contamos con puestos especializados como <em>Raíz Verde</em>, que ofrece alternativas
+                saludables, hamburguesas de lenteja y bowls orgánicos libres de carne.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="bg-dark text-white pt-5 pb-4 mt-5">
+    <div class="container text-center text-md-start">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h5 class="text-uppercase fw-bold mb-3 text-warning">Sabores de la Plaza</h5>
+          <p class="small text-white-50">Colectivo de emprendimientos de comida tradicional en Colombia.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h5 class="text-uppercase fw-bold mb-3">¿Olvidaste algo?</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" class="text-decoration-none text-white-50">Inicio</a></li>
+            <li class="mb-2"><a href="puestos.html" class="text-decoration-none text-white-50">Nuestros puestos</a></li>
+            <li class="mb-2"><a href="contacto.html" class="text-decoration-none text-white-50">Contactanos</a></li>
+            <li class="mb-2"><a href="index.html#faq" class="text-decoration-none text-white-50">Preguntas
+                Frecuentes</a></li>
+            <li class="mb-2"><a href="contacto.html#pqrs" class="text-decoration-none text-white-50">Canal de PQRS</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h5 class="text-uppercase fw-bold mb-3">¡Visítanos!</h5>
+          <p class="small text-white-50">Ven a disfrutar del mejor sabor local, fresco y hecho a mano todos los días.
+          </p>
+          <p class="small mb-1">Ubicación: Plaza de Mercado Central, Local 12 al 18, Colombia.</p>
+        </div>
+      </div>
+      <hr class="my-4 border-secondary">
+      <div class="text-center">
+        <p class="small text-white-50 mb-0">&copy; 2026 Sabores de la Plaza. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
